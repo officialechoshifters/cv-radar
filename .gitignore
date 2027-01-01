@@ -1,0 +1,32 @@
+# Python / environment
+.venv/
+__pycache__/
+*.pyc
+
+# Local caches and outputs (rebuilt by the app)
+data/index.json
+data/build_checkpoint.json
+data/build.lock
+data/last_results.json
+data/last_results.json.bak
+data/last_results.xlsx
+data/collector_results.json
+data/collector_report.xlsx
+data/candidate_skills.json
+data/pool_scores.json
+data/*.log
+data/*.ps1
+
+# Private data: never commit CVs
+CV for test/*
+!CV for test/.keep
+
+# Old database from an earlier version (no code reads it)
+cv_ranking.db
+
+# Editor / OS / tooling
+.DS_Store
+._*
+.freebuff/
+.cloud-attachments/
+data/smoke_results.json
